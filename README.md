@@ -6,11 +6,21 @@ Built using **Swift**, **UIKit** and **Realm**, as a course project based on The
 
 ---
 
+## 📸 Screenshots
+
+<p>
+  <img src="Screenshots/categories.png" width="250" alt="Category list">
+  <img src="Screenshots/tasks.png" width="250" alt="Task list">
+  <img src="Screenshots/search.png" width="250" alt="Search results">
+</p>
+
+---
+
 ## 🌟 Features
 
 - **Categories**: Group tasks into categories, each with its own randomly chosen colour.
 - **Tasks**: Add tasks to a category and tap to mark them as done.
-- **Search**: Find tasks by title, ignoring case and accents.
+- **Live Search**: The list filters as you type, showing tasks whose titles start with your text, ignoring case and accents.
 - **Swipe to Delete**: Remove categories and tasks with a swipe.
 - **Colour Theming**: Each task screen takes its category's colour, with a gradient down the list and readable text colours.
 - **Input Validation**: The Add button stays disabled until real text is typed.

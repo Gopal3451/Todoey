@@ -12,7 +12,7 @@
 		18E402C930DA858C00C8E87D /* Category.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18E402C830DA858200C8E87D /* Category.swift */; };
 		18E402CB30DA859800C8E87D /* Item .swift in Sources */ = {isa = PBXBuildFile; fileRef = 18E402CA30DA859800C8E87D /* Item .swift */; };
 		18E402CD30DAF75800C8E87D /* SwipeTableViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18E402CC30DAF75800C8E87D /* SwipeTableViewController.swift */; };
-		18E402FD30DBCD2300C8E87D /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = 18E402FC30DBCD2300C8E87D /* README.md */; };
+		18E402FD30DBCD2300C8E87D /* README 2.md in Resources */ = {isa = PBXBuildFile; fileRef = 18E402FC30DBCD2300C8E87D /* README 2.md */; };
 		9F2A0617DE9D4B8AFF482B6D /* Pods_Todoey.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 6F391872CD3390F15687E47C /* Pods_Todoey.framework */; };
 		EB2BE4FA239524DB00FB933B /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = EB2BE4F9239524DB00FB933B /* AppDelegate.swift */; };
 		EB2BE4FE239524DB00FB933B /* TodoListViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = EB2BE4FD239524DB00FB933B /* TodoListViewController.swift */; };
@@ -27,7 +27,7 @@
 		18E402C830DA858200C8E87D /* Category.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Category.swift; sourceTree = "<group>"; };
 		18E402CA30DA859800C8E87D /* Item .swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Item .swift"; sourceTree = "<group>"; };
 		18E402CC30DAF75800C8E87D /* SwipeTableViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwipeTableViewController.swift; sourceTree = "<group>"; };
-		18E402FC30DBCD2300C8E87D /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		18E402FC30DBCD2300C8E87D /* README 2.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = "README 2.md"; sourceTree = "<group>"; };
 		6F391872CD3390F15687E47C /* Pods_Todoey.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_Todoey.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		73700A64A747A587E2A4E668 /* Pods-Todoey.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Todoey.release.xcconfig"; path = "Target Support Files/Pods-Todoey/Pods-Todoey.release.xcconfig"; sourceTree = "<group>"; };
 		EB2BE4F6239524DB00FB933B /* Todoey.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Todoey.app; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -74,7 +74,6 @@
 			children = (
 				1850D78530D9B99900C2A3DC /* CategoryViewController.swift */,
 				EB2BE4FD239524DB00FB933B /* TodoListViewController.swift */,
-				18E402FC30DBCD2300C8E87D /* README.md */,
 				18E402CC30DAF75800C8E87D /* SwipeTableViewController.swift */,
 			);
 			path = Controller;
@@ -100,6 +99,7 @@
 		EB2BE4ED239524DB00FB933B = {
 			isa = PBXGroup;
 			children = (
+				18E402FC30DBCD2300C8E87D /* README 2.md */,
 				EB2BE4F8239524DB00FB933B /* Todoey */,
 				EB2BE4F7239524DB00FB933B /* Products */,
 				8229C92797B481F85401B340 /* Pods */,
@@ -192,7 +192,7 @@
 			files = (
 				EB2BE506239524DC00FB933B /* LaunchScreen.storyboard in Resources */,
 				EB2BE503239524DC00FB933B /* Assets.xcassets in Resources */,
-				18E402FD30DBCD2300C8E87D /* README.md in Resources */,
+				18E402FD30DBCD2300C8E87D /* README 2.md in Resources */,
 				EB2BE501239524DB00FB933B /* Main.storyboard in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;

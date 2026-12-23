@@ -28,6 +28,7 @@ class TodoListViewController: SwipeTableViewController {
     
     override func viewDidLoad() {
         super.viewDidLoad()
+        searchBar.delegate = self
         tableView.separatorStyle = .none
     }
     
@@ -177,25 +178,26 @@ class TodoListViewController: SwipeTableViewController {
     }
 
     
-    //MARK: - SearchBar Delegate Methods
-    extension TodoListViewController: UISearchBarDelegate {
+//MARK: - SearchBar Delegate Methods
+extension TodoListViewController: UISearchBarDelegate {
+    
+    // Filters as the user types
+    func searchBar(_ searchBar: UISearchBar, textDidChange searchText: String) {
+        print("Searching for: \(searchText)") // temporary check
         
-        // Search ignores case and accents ([cd]); matches are ordered oldest first.
-        func searchBarSearchButtonClicked(_ searchBar: UISearchBar) {
-            toDoItems = toDoItems?.filter("title CONTAINS[cd] %@", searchBar.text!).sorted(byKeyPath: "dateCreated", ascending: true)
+        loadItems() // always start from the full list
+        
+        if searchText.isEmpty {
+            DispatchQueue.main.async {
+                searchBar.resignFirstResponder()
+            }
+        } else {
+            toDoItems = toDoItems?.filter("title BEGINSWITH[cd] %@", searchText)
             tableView.reloadData()
         }
-        
-        // Clearing the search field brings back the full list.
-        func searchBar(_ searchBar: UISearchBar, textDidChange searchText: String) {
-            if searchBar.text?.count == 0 {
-                loadItems() // Has default fetch request giving all items
-                
-                // Dismiss the keyboard on the main thread.
-                DispatchQueue.main.async {
-                    searchBar.resignFirstResponder()
-                }
-                
-            }
-        }
     }
+    
+    func searchBarSearchButtonClicked(_ searchBar: UISearchBar) {
+        searchBar.resignFirstResponder()
+    }
+}
